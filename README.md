@@ -6,10 +6,12 @@
 
 ## 角色预览
 
-| [毛利兰](pets/ran-mouri-chibi/) | [红猪](pets/porco-rosso-chibi/) | [宫水三叶](pets/mitsuha-miyamizu-chibi/) |
-| :---: | :---: | :---: |
-| <img src="pets/ran-mouri-chibi/preview.gif" width="144" alt="小兰 · 清晰Q版"> | <img src="pets/porco-rosso-chibi/preview.gif" width="144" alt="红猪 · 飞行员Q版"> | <img src="pets/mitsuha-miyamizu-chibi/preview.gif" width="144" alt="三叶 · 紧凑Q版"> |
-| `ran-mouri-chibi` | `porco-rosso-chibi` | `mitsuha-miyamizu-chibi` |
+| [毛利兰 · 水彩版](pets/ran-watercolor/) | [毛利兰 · 清晰 Q 版](pets/ran-mouri-chibi/) | [红猪](pets/porco-rosso-chibi/) | [宫水三叶](pets/mitsuha-miyamizu-chibi/) |
+| :---: | :---: | :---: | :---: |
+| <img src="pets/ran-watercolor/preview.gif" width="144" alt="小兰 · 水彩版"> | <img src="pets/ran-mouri-chibi/preview.gif" width="144" alt="小兰 · 清晰Q版"> | <img src="pets/porco-rosso-chibi/preview.gif" width="144" alt="红猪 · 飞行员Q版"> | <img src="pets/mitsuha-miyamizu-chibi/preview.gif" width="144" alt="三叶 · 紧凑Q版"> |
+| `ran-watercolor` | `ran-mouri-chibi` | `porco-rosso-chibi` | `mitsuha-miyamizu-chibi` |
+
+水彩版小兰会直立眨眼、歪头挥手、侧坐等你回复，工作时还会拿出小本子。两个版本的小兰可以同时安装。
 
 ## 安装
 
@@ -28,18 +30,18 @@
 
 [下载 ZIP](https://github.com/haokwok2002/codex-pet/archive/refs/heads/main.zip) 并解压，在仓库根目录打开终端，按系统选择下方命令。
 
-以下命令以毛利兰为例。安装其他角色时，把命令末尾的 `ran-mouri-chibi` 换成对应预览下方的英文标识。重复安装会覆盖该角色的配置和精灵图。
+以下命令以水彩版小兰为例。安装其他角色时，把命令末尾的 `ran-watercolor` 换成对应预览下方的英文标识。重复安装会覆盖该角色的配置和精灵图。
 
 **Windows PowerShell**
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\install.ps1 ran-mouri-chibi
+powershell -ExecutionPolicy Bypass -File .\install.ps1 ran-watercolor
 ```
 
 **macOS / Linux**
 
 ```bash
-bash install.sh ran-mouri-chibi
+bash install.sh ran-watercolor
 ```
 
 安装完成后，完全退出并重新打开 Codex Desktop，在宠物列表中启用你选的角色。

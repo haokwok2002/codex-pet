@@ -5,11 +5,12 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 PET="${1:-}"
 
 case "$PET" in
+  ran-watercolor) PET_ID=ran-watercolor ;;
   ran-mouri-chibi) PET_ID=ran-chibi-clear-v2 ;;
   porco-rosso-chibi) PET_ID=porco-rosso-chibi-v1 ;;
   mitsuha-miyamizu-chibi) PET_ID=mitsuha-miyamizu-chibi ;;
   *)
-    printf '用法: bash install.sh <ran-mouri-chibi|porco-rosso-chibi|mitsuha-miyamizu-chibi>\n' >&2
+    printf '用法: bash install.sh <ran-watercolor|ran-mouri-chibi|porco-rosso-chibi|mitsuha-miyamizu-chibi>\n' >&2
     exit 2
     ;;
 esac

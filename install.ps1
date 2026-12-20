@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet("ran-mouri-chibi", "porco-rosso-chibi", "mitsuha-miyamizu-chibi")]
+    [ValidateSet("ran-watercolor", "ran-mouri-chibi", "porco-rosso-chibi", "mitsuha-miyamizu-chibi")]
     [string]$Pet
 )
 
